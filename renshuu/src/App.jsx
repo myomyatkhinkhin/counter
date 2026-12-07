@@ -3,6 +3,21 @@ import './App.css'
 
 const STEPS = [1, 5, 10]
 
+// Garden decoration (light mode). Fixed values so animations don't restart on re-render.
+const PETALS = Array.from({ length: 14 }, (_, i) => ({
+  x: (i * 37 + 8) % 100,
+  size: 16 + ((i * 5) % 12),
+  dur: 11 + ((i * 3) % 7),
+  delay: -((i * 2.3) % 14),
+  icon: ['🌸', '🍃', '🌼', '🌸'][i % 4],
+}))
+const POLLEN = Array.from({ length: 10 }, (_, i) => ({
+  x: (i * 53 + 10) % 95,
+  y: 15 + ((i * 17) % 50),
+  delay: -((i * 1.9) % 9),
+}))
+const FLOWERS = ['🌷', '🌼', '🌸', '🌱', '🌻', '🌿', '🌺', '🌷', '🌼', '🌸', '🌱', '🌻']
+
 function loadCount() {
   try {
     const saved = Number(localStorage.getItem('count'))
@@ -76,7 +91,7 @@ function App() {
 
   return (
     <main className="page">
-      {/* Space background (only visible in dark mode) */}
+      {/* Space background (dark mode) */}
       <div className="space" aria-hidden="true">
         <div className="stars s1" />
         <div className="stars s2" />
@@ -86,6 +101,50 @@ function App() {
         <span className="shooting-star ss3" />
         <div className="planet" />
         <div className="moon" />
+      </div>
+
+      {/* Garden background (light mode) */}
+      <div className="garden" aria-hidden="true">
+        <div className="sun" />
+        {POLLEN.map((p, i) => (
+          <span
+            key={`pollen-${i}`}
+            className="pollen"
+            style={{ left: `${p.x}%`, top: `${p.y}%`, animationDelay: `${p.delay}s` }}
+          />
+        ))}
+        {PETALS.map((p, i) => (
+          <span
+            key={`petal-${i}`}
+            className="petal"
+            style={{
+              left: `${p.x}%`,
+              fontSize: `${p.size}px`,
+              animationDuration: `${p.dur}s`,
+              animationDelay: `${p.delay}s`,
+            }}
+          >
+            {p.icon}
+          </span>
+        ))}
+        <span className="butterfly b1">
+          <span>🦋</span>
+        </span>
+        <span className="butterfly b2">
+          <span>🦋</span>
+        </span>
+        <div className="grass" />
+        <div className="flowers">
+          {FLOWERS.map((f, i) => (
+            <span
+              key={`flower-${i}`}
+              className="flower"
+              style={{ animationDelay: `${-(i * 0.7)}s` }}
+            >
+              {f}
+            </span>
+          ))}
+        </div>
       </div>
 
       <section className="card">

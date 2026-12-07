@@ -1,20 +1,20 @@
 :root {
-  --text: #8a7d74;
-  --text-h: #3d342f;
-  --bg: #f7f1ea;
-  --card: #fffcf8;
-  --border: #eadfd3;
-  --code-bg: #f3e9df;
-  --accent: #b9786a;
-  --accent-hover: #a5655a;
-  --accent-bg: #f5e3dc;
-  --accent-border: #e3b9ad;
-  --sage: #8fa38a;
-  --sage-bg: #e6eee3;
-  --social-bg: #f6ede4;
+  --text: #6f7a68;
+  --text-h: #2f3b2b;
+  --bg: #f1f6ea;
+  --card: #fffef9;
+  --border: #dfe8d3;
+  --code-bg: #e9f1df;
+  --accent: #4f8a5b;
+  --accent-hover: #447a50;
+  --accent-bg: #e3f0dc;
+  --accent-border: #b5d4b0;
+  --sage: #cf708a;
+  --sage-bg: #fbe7ec;
+  --social-bg: #f1f6e8;
   --on-accent: #fff;
-  --page-bg: linear-gradient(160deg, #f9f3ec 0%, #f4e9e1 55%, #e9efe6 100%);
-  --shadow: 0 12px 32px -14px rgba(120, 90, 70, 0.3);
+  --page-bg: linear-gradient(180deg, #e6f2e1 0%, #f7f5e6 55%, #dcecd0 100%);
+  --shadow: 0 12px 32px -14px rgba(70, 110, 60, 0.3);
 
   --sans: 'Helvetica Neue', 'Hiragino Sans', 'Yu Gothic', system-ui, sans-serif;
   --heading: Georgia, 'Times New Roman', 'Hiragino Mincho ProN', serif;

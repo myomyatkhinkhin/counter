@@ -230,12 +230,8 @@
   }
 }
 
-/* ---------- Space (dark mode only) ---------- */
+/* ---------- Space (light + dark) ---------- */
 .space {
-  display: none;
-}
-
-:root[data-theme='dark'] .space {
   display: block;
   position: fixed;
   inset: 0;
@@ -289,116 +285,116 @@
   width: 1px;
   height: 1px;
   --shadow-stars:
-    41vw 19vh #ffe9f0,
-    83vw 6vh #fff,
-    68vw 12vh #eaf2ff,
-    74vw 7vh #fff4d6,
-    27vw 4vh #fff,
-    55vw 53vh #fff,
-    30vw 11vh #fff4d6,
-    54vw 7vh #fff4d6,
-    15vw 28vh #fff4d6,
-    7vw 73vh #fff4d6,
-    50vw 6vh #fff,
-    5vw 71vh #fff,
-    37vw 53vh #fff,
-    69vw 15vh #fff4d6,
-    39vw 71vh #fff,
-    13vw 74vh #fff4d6,
-    81vw 24vh #eaf2ff,
-    12vw 70vh #fff,
-    72vw 7vh #fff4d6,
-    26vw 63vh #fff4d6,
-    54vw 99vh #eaf2ff,
-    59vw 74vh #ffe9f0,
-    46vw 38vh #fff,
-    23vw 89vh #fff,
-    10vw 73vh #eaf2ff,
-    67vw 63vh #eaf2ff,
-    93vw 57vh #eaf2ff,
-    77vw 9vh #fff,
-    65vw 53vh #fff,
-    96vw 43vh #fff,
-    62vw 53vh #fff,
-    85vw 9vh #fff4d6,
-    73vw 40vh #eaf2ff,
-    88vw 44vh #fff4d6,
-    63vw 74vh #ffe9f0,
-    8vw 11vh #eaf2ff,
-    60vw 89vh #fff,
-    7vw 93vh #eaf2ff,
-    82vw 73vh #ffe9f0,
-    36vw 91vh #ffe9f0,
-    85vw 44vh #fff,
-    59vw 45vh #fff,
-    78vw 14vh #ffe9f0,
-    7vw 27vh #eaf2ff,
-    16vw 94vh #fff,
-    50vw 50vh #ffe9f0,
-    10vw 21vh #ffe9f0,
-    51vw 70vh #eaf2ff,
-    17vw 55vh #fff4d6,
-    35vw 90vh #ffe9f0,
-    45vw 87vh #ffe9f0,
-    29vw 19vh #fff,
-    22vw 19vh #fff,
-    84vw 29vh #fff,
-    62vw 75vh #fff,
-    33vw 36vh #fff,
-    18vw 53vh #fff4d6,
-    47vw 78vh #fff4d6,
-    40vw 16vh #fff4d6,
-    79vw 83vh #fff,
-    58vw 99vh #fff4d6,
-    50vw 50vh #ffe9f0,
-    50vw 13vh #ffe9f0,
-    81vw 51vh #fff,
-    24vw 8vh #fff,
-    56vw 20vh #fff,
-    43vw 76vh #fff,
-    13vw 0vh #fff4d6,
-    19vw 68vh #fff,
-    46vw 78vh #fff,
-    9vw 26vh #fff4d6,
-    48vw 19vh #eaf2ff,
-    44vw 77vh #eaf2ff,
-    60vw 15vh #fff,
-    62vw 59vh #ffe9f0,
-    61vw 39vh #fff,
-    18vw 13vh #eaf2ff,
-    94vw 33vh #ffe9f0,
-    88vw 20vh #fff4d6,
-    2vw 26vh #fff4d6,
-    46vw 18vh #fff4d6,
-    3vw 97vh #fff4d6,
-    38vw 82vh #fff,
-    89vw 33vh #fff4d6,
-    46vw 21vh #eaf2ff,
-    98vw 28vh #fff4d6,
-    69vw 99vh #fff4d6,
-    42vw 81vh #fff,
-    78vw 100vh #fff,
-    30vw 51vh #fff,
-    25vw 66vh #ffe9f0,
-    45vw 93vh #fff,
-    3vw 35vh #ffe9f0,
-    33vw 24vh #fff4d6,
-    44vw 57vh #eaf2ff,
-    46vw 10vh #fff,
-    13vw 29vh #ffe9f0,
-    25vw 43vh #fff,
-    61vw 79vh #fff4d6,
-    0vw 61vh #eaf2ff,
-    82vw 10vh #fff,
-    49vw 100vh #fff,
-    61vw 22vh #ffe9f0,
-    81vw 42vh #fff,
-    92vw 50vh #ffe9f0,
-    51vw 95vh #fff,
-    92vw 20vh #fff,
-    16vw 3vh #fff,
-    75vw 59vh #fff,
-    78vw 76vh #ffe9f0;
+    41vw 19vh var(--star-c),
+    83vw 6vh var(--star-a),
+    68vw 12vh var(--star-b),
+    74vw 7vh var(--star-d),
+    27vw 4vh var(--star-a),
+    55vw 53vh var(--star-a),
+    30vw 11vh var(--star-d),
+    54vw 7vh var(--star-d),
+    15vw 28vh var(--star-d),
+    7vw 73vh var(--star-d),
+    50vw 6vh var(--star-a),
+    5vw 71vh var(--star-a),
+    37vw 53vh var(--star-a),
+    69vw 15vh var(--star-d),
+    39vw 71vh var(--star-a),
+    13vw 74vh var(--star-d),
+    81vw 24vh var(--star-b),
+    12vw 70vh var(--star-a),
+    72vw 7vh var(--star-d),
+    26vw 63vh var(--star-d),
+    54vw 99vh var(--star-b),
+    59vw 74vh var(--star-c),
+    46vw 38vh var(--star-a),
+    23vw 89vh var(--star-a),
+    10vw 73vh var(--star-b),
+    67vw 63vh var(--star-b),
+    93vw 57vh var(--star-b),
+    77vw 9vh var(--star-a),
+    65vw 53vh var(--star-a),
+    96vw 43vh var(--star-a),
+    62vw 53vh var(--star-a),
+    85vw 9vh var(--star-d),
+    73vw 40vh var(--star-b),
+    88vw 44vh var(--star-d),
+    63vw 74vh var(--star-c),
+    8vw 11vh var(--star-b),
+    60vw 89vh var(--star-a),
+    7vw 93vh var(--star-b),
+    82vw 73vh var(--star-c),
+    36vw 91vh var(--star-c),
+    85vw 44vh var(--star-a),
+    59vw 45vh var(--star-a),
+    78vw 14vh var(--star-c),
+    7vw 27vh var(--star-b),
+    16vw 94vh var(--star-a),
+    50vw 50vh var(--star-c),
+    10vw 21vh var(--star-c),
+    51vw 70vh var(--star-b),
+    17vw 55vh var(--star-d),
+    35vw 90vh var(--star-c),
+    45vw 87vh var(--star-c),
+    29vw 19vh var(--star-a),
+    22vw 19vh var(--star-a),
+    84vw 29vh var(--star-a),
+    62vw 75vh var(--star-a),
+    33vw 36vh var(--star-a),
+    18vw 53vh var(--star-d),
+    47vw 78vh var(--star-d),
+    40vw 16vh var(--star-d),
+    79vw 83vh var(--star-a),
+    58vw 99vh var(--star-d),
+    50vw 50vh var(--star-c),
+    50vw 13vh var(--star-c),
+    81vw 51vh var(--star-a),
+    24vw 8vh var(--star-a),
+    56vw 20vh var(--star-a),
+    43vw 76vh var(--star-a),
+    13vw 0vh var(--star-d),
+    19vw 68vh var(--star-a),
+    46vw 78vh var(--star-a),
+    9vw 26vh var(--star-d),
+    48vw 19vh var(--star-b),
+    44vw 77vh var(--star-b),
+    60vw 15vh var(--star-a),
+    62vw 59vh var(--star-c),
+    61vw 39vh var(--star-a),
+    18vw 13vh var(--star-b),
+    94vw 33vh var(--star-c),
+    88vw 20vh var(--star-d),
+    2vw 26vh var(--star-d),
+    46vw 18vh var(--star-d),
+    3vw 97vh var(--star-d),
+    38vw 82vh var(--star-a),
+    89vw 33vh var(--star-d),
+    46vw 21vh var(--star-b),
+    98vw 28vh var(--star-d),
+    69vw 99vh var(--star-d),
+    42vw 81vh var(--star-a),
+    78vw 100vh var(--star-a),
+    30vw 51vh var(--star-a),
+    25vw 66vh var(--star-c),
+    45vw 93vh var(--star-a),
+    3vw 35vh var(--star-c),
+    33vw 24vh var(--star-d),
+    44vw 57vh var(--star-b),
+    46vw 10vh var(--star-a),
+    13vw 29vh var(--star-c),
+    25vw 43vh var(--star-a),
+    61vw 79vh var(--star-d),
+    0vw 61vh var(--star-b),
+    82vw 10vh var(--star-a),
+    49vw 100vh var(--star-a),
+    61vw 22vh var(--star-c),
+    81vw 42vh var(--star-a),
+    92vw 50vh var(--star-c),
+    51vw 95vh var(--star-a),
+    92vw 20vh var(--star-a),
+    16vw 3vh var(--star-a),
+    75vw 59vh var(--star-a),
+    78vw 76vh var(--star-c);
   box-shadow: var(--shadow-stars);
   animation:
     drift 140s linear infinite,
@@ -409,51 +405,51 @@
   width: 2px;
   height: 2px;
   --shadow-stars:
-    84vw 44vh #fff,
-    70vw 70vh #fff,
-    2vw 1vh #fff,
-    67vw 95vh #fff,
-    55vw 24vh #fff,
-    3vw 32vh #fff,
-    37vw 64vh #fff,
-    97vw 75vh #eaf2ff,
-    33vw 69vh #ffe9f0,
-    16vw 7vh #eaf2ff,
-    58vw 84vh #fff4d6,
-    66vw 53vh #fff4d6,
-    16vw 68vh #fff,
-    67vw 65vh #fff,
-    56vw 99vh #fff,
-    77vw 0vh #fff,
-    22vw 18vh #ffe9f0,
-    79vw 92vh #fff,
-    71vw 7vh #eaf2ff,
-    87vw 66vh #fff4d6,
-    71vw 61vh #fff,
-    71vw 7vh #fff,
-    24vw 35vh #fff,
-    98vw 12vh #fff4d6,
-    57vw 71vh #fff,
-    97vw 8vh #ffe9f0,
-    41vw 78vh #fff4d6,
-    77vw 65vh #fff,
-    88vw 35vh #ffe9f0,
-    65vw 68vh #ffe9f0,
-    64vw 31vh #fff4d6,
-    33vw 71vh #fff,
-    57vw 17vh #ffe9f0,
-    15vw 50vh #ffe9f0,
-    40vw 9vh #fff,
-    54vw 9vh #fff,
-    85vw 38vh #fff,
-    99vw 19vh #eaf2ff,
-    18vw 32vh #fff,
-    59vw 28vh #fff,
-    50vw 62vh #fff,
-    85vw 28vh #fff,
-    90vw 55vh #fff4d6,
-    51vw 43vh #ffe9f0,
-    25vw 45vh #eaf2ff;
+    84vw 44vh var(--star-a),
+    70vw 70vh var(--star-a),
+    2vw 1vh var(--star-a),
+    67vw 95vh var(--star-a),
+    55vw 24vh var(--star-a),
+    3vw 32vh var(--star-a),
+    37vw 64vh var(--star-a),
+    97vw 75vh var(--star-b),
+    33vw 69vh var(--star-c),
+    16vw 7vh var(--star-b),
+    58vw 84vh var(--star-d),
+    66vw 53vh var(--star-d),
+    16vw 68vh var(--star-a),
+    67vw 65vh var(--star-a),
+    56vw 99vh var(--star-a),
+    77vw 0vh var(--star-a),
+    22vw 18vh var(--star-c),
+    79vw 92vh var(--star-a),
+    71vw 7vh var(--star-b),
+    87vw 66vh var(--star-d),
+    71vw 61vh var(--star-a),
+    71vw 7vh var(--star-a),
+    24vw 35vh var(--star-a),
+    98vw 12vh var(--star-d),
+    57vw 71vh var(--star-a),
+    97vw 8vh var(--star-c),
+    41vw 78vh var(--star-d),
+    77vw 65vh var(--star-a),
+    88vw 35vh var(--star-c),
+    65vw 68vh var(--star-c),
+    64vw 31vh var(--star-d),
+    33vw 71vh var(--star-a),
+    57vw 17vh var(--star-c),
+    15vw 50vh var(--star-c),
+    40vw 9vh var(--star-a),
+    54vw 9vh var(--star-a),
+    85vw 38vh var(--star-a),
+    99vw 19vh var(--star-b),
+    18vw 32vh var(--star-a),
+    59vw 28vh var(--star-a),
+    50vw 62vh var(--star-a),
+    85vw 28vh var(--star-a),
+    90vw 55vh var(--star-d),
+    51vw 43vh var(--star-c),
+    25vw 45vh var(--star-b);
   box-shadow: var(--shadow-stars);
   animation:
     drift 90s linear infinite,
@@ -464,22 +460,22 @@
   width: 3px;
   height: 3px;
   --shadow-stars:
-    11vw 92vh #eaf2ff,
-    2vw 43vh #fff4d6,
-    58vw 56vh #fff,
-    49vw 42vh #fff4d6,
-    79vw 37vh #fff4d6,
-    8vw 14vh #fff,
-    13vw 10vh #eaf2ff,
-    34vw 5vh #fff,
-    34vw 96vh #fff,
-    54vw 86vh #eaf2ff,
-    51vw 19vh #fff4d6,
-    65vw 73vh #ffe9f0,
-    89vw 41vh #fff,
-    35vw 7vh #fff,
-    54vw 9vh #eaf2ff,
-    2vw 81vh #fff;
+    11vw 92vh var(--star-b),
+    2vw 43vh var(--star-d),
+    58vw 56vh var(--star-a),
+    49vw 42vh var(--star-d),
+    79vw 37vh var(--star-d),
+    8vw 14vh var(--star-a),
+    13vw 10vh var(--star-b),
+    34vw 5vh var(--star-a),
+    34vw 96vh var(--star-a),
+    54vw 86vh var(--star-b),
+    51vw 19vh var(--star-d),
+    65vw 73vh var(--star-c),
+    89vw 41vh var(--star-a),
+    35vw 7vh var(--star-a),
+    54vw 9vh var(--star-b),
+    2vw 81vh var(--star-a);
   box-shadow: var(--shadow-stars);
   animation:
     drift 60s linear infinite,
@@ -644,6 +640,334 @@
   .space::before,
   .card,
   .count-number {
+    animation: none !important;
+  }
+}
+
+/* ---------- Space colours: light mode (soft pastel) ---------- */
+:root {
+  --star-a: #d99a8a;
+  --star-b: #c4a574;
+  --star-c: #9fb59a;
+  --star-d: #e3b9ad;
+}
+
+:root[data-theme='dark'] {
+  --star-a: #fff;
+  --star-b: #eaf2ff;
+  --star-c: #ffe9f0;
+  --star-d: #fff4d6;
+}
+
+:root:not([data-theme='dark']) .stars.s1 {
+  width: 2px;
+  height: 2px;
+}
+
+:root:not([data-theme='dark']) .stars.s2 {
+  width: 3px;
+  height: 3px;
+}
+
+:root:not([data-theme='dark']) .stars.s3 {
+  width: 4px;
+  height: 4px;
+}
+
+:root:not([data-theme='dark']) .space::before {
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(244, 190, 175, 0.4), transparent 55%),
+    radial-gradient(ellipse at 80% 70%, rgba(190, 170, 230, 0.3), transparent 55%),
+    radial-gradient(ellipse at 55% 10%, rgba(170, 205, 185, 0.3), transparent 50%);
+}
+
+:root:not([data-theme='dark']) .shooting-star {
+  background: linear-gradient(90deg, #d98f7e, rgba(217, 143, 126, 0));
+  filter: drop-shadow(0 0 4px rgba(217, 143, 126, 0.6));
+}
+
+:root:not([data-theme='dark']) .planet {
+  background: radial-gradient(
+    circle at 30% 30%,
+    #fde3d2 0%,
+    #e7a99b 50%,
+    #b9786a 100%
+  );
+  box-shadow:
+    0 20px 40px rgba(185, 120, 106, 0.3),
+    inset -14px -10px 24px rgba(120, 60, 50, 0.25);
+}
+
+:root:not([data-theme='dark']) .planet::before {
+  border-color: rgba(185, 120, 106, 0.4);
+}
+
+:root:not([data-theme='dark']) .moon {
+  background: radial-gradient(circle at 30% 30%, #fffaf0, #d9cfc3 70%);
+  box-shadow:
+    0 10px 24px rgba(150, 120, 100, 0.25),
+    inset -5px -4px 9px rgba(120, 90, 70, 0.25);
+}
+
+/* Card sits above the sky in both themes */
+.card {
+  z-index: 1;
+  background: rgba(255, 254, 249, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: card-float 7s ease-in-out infinite;
+}
+
+/* ================= Garden (light mode) ================= */
+.garden {
+  display: none;
+}
+
+:root:not([data-theme='dark']) .space {
+  display: none;
+}
+
+:root:not([data-theme='dark']) .garden {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Sun */
+.sun {
+  position: absolute;
+  top: -110px;
+  left: -110px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 238, 165, 0.95) 0%,
+    rgba(255, 238, 165, 0.45) 40%,
+    transparent 70%
+  );
+  animation: sun-pulse 6s ease-in-out infinite alternate;
+}
+
+.sun::before {
+  content: '';
+  position: absolute;
+  inset: -70px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    rgba(255, 240, 170, 0.4) 0deg 8deg,
+    transparent 8deg 24deg
+  );
+  -webkit-mask-image: radial-gradient(
+    circle,
+    transparent 30%,
+    #000 45%,
+    transparent 72%
+  );
+  mask-image: radial-gradient(circle, transparent 30%, #000 45%, transparent 72%);
+  animation: spin 70s linear infinite;
+}
+
+@keyframes sun-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  to {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Falling petals and leaves */
+.petal {
+  position: absolute;
+  top: -40px;
+  opacity: 0;
+  animation: petal-fall 14s linear infinite;
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translate(0, -5vh) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.95;
+  }
+  25% {
+    transform: translate(40px, 25vh) rotate(90deg);
+  }
+  50% {
+    transform: translate(-30px, 55vh) rotate(200deg);
+  }
+  75% {
+    transform: translate(35px, 85vh) rotate(290deg);
+  }
+  92% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-10px, 110vh) rotate(380deg);
+    opacity: 0;
+  }
+}
+
+/* Glowing pollen / fireflies */
+.pollen {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 226, 120, 0.95);
+  box-shadow: 0 0 10px 3px rgba(255, 226, 120, 0.6);
+  opacity: 0;
+  animation: pollen 9s ease-in-out infinite;
+}
+
+@keyframes pollen {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(35px, -35vh);
+    opacity: 0;
+  }
+}
+
+/* Butterflies (outer = flight path, inner = wing flap) */
+.butterfly {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 28px;
+  animation: flutter-a 26s ease-in-out infinite;
+}
+
+.butterfly > span {
+  display: inline-block;
+  animation: flap 0.55s ease-in-out infinite alternate;
+}
+
+.butterfly.b2 {
+  font-size: 22px;
+  animation: flutter-b 32s ease-in-out -10s infinite;
+}
+
+@keyframes flutter-a {
+  0% {
+    transform: translate(-10vw, 62vh) rotate(0deg);
+  }
+  25% {
+    transform: translate(28vw, 38vh) rotate(10deg);
+  }
+  50% {
+    transform: translate(58vw, 56vh) rotate(-8deg);
+  }
+  75% {
+    transform: translate(82vw, 28vh) rotate(8deg);
+  }
+  100% {
+    transform: translate(110vw, 46vh) rotate(0deg);
+  }
+}
+
+@keyframes flutter-b {
+  0% {
+    transform: translate(110vw, 25vh) rotate(0deg);
+  }
+  30% {
+    transform: translate(70vw, 48vh) rotate(-10deg);
+  }
+  60% {
+    transform: translate(35vw, 30vh) rotate(8deg);
+  }
+  100% {
+    transform: translate(-10vw, 52vh) rotate(0deg);
+  }
+}
+
+@keyframes flap {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.45);
+  }
+}
+
+/* Grass + swaying flowers along the bottom */
+.grass {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 90px;
+  background: linear-gradient(
+    to top,
+    rgba(110, 170, 95, 0.5),
+    rgba(150, 200, 120, 0.2) 60%,
+    transparent
+  );
+}
+
+.flowers {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  padding: 0 2vw;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.flower {
+  display: inline-block;
+  transform-origin: bottom center;
+  animation: sway 4.5s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .flowers {
+    font-size: 24px;
+  }
+
+  .sun {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .garden *,
+  .garden::before {
     animation: none !important;
   }
 }
