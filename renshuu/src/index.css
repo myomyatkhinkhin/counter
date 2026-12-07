@@ -1,0 +1,124 @@
+:root {
+  --text: #8a7d74;
+  --text-h: #3d342f;
+  --bg: #f7f1ea;
+  --card: #fffcf8;
+  --border: #eadfd3;
+  --code-bg: #f3e9df;
+  --accent: #b9786a;
+  --accent-hover: #a5655a;
+  --accent-bg: #f5e3dc;
+  --accent-border: #e3b9ad;
+  --sage: #8fa38a;
+  --sage-bg: #e6eee3;
+  --social-bg: #f6ede4;
+  --on-accent: #fff;
+  --page-bg: linear-gradient(160deg, #f9f3ec 0%, #f4e9e1 55%, #e9efe6 100%);
+  --shadow: 0 12px 32px -14px rgba(120, 90, 70, 0.3);
+
+  --sans: 'Helvetica Neue', 'Hiragino Sans', 'Yu Gothic', system-ui, sans-serif;
+  --heading: Georgia, 'Times New Roman', 'Hiragino Mincho ProN', serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 17px/160% var(--sans);
+  letter-spacing: 0.2px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='dark'] {
+  --text: #b3a79e;
+  --text-h: #f1e8e1;
+  --bg: #090a0f;
+  --card: #26211f;
+  --border: #3a322e;
+  --code-bg: #332b27;
+  --accent: #e0a090;
+  --accent-hover: #eab3a5;
+  --accent-bg: rgba(224, 160, 144, 0.14);
+  --accent-border: rgba(224, 160, 144, 0.45);
+  --sage: #a8bda3;
+  --sage-bg: rgba(168, 189, 163, 0.14);
+  --social-bg: #2e2724;
+  --on-accent: #2a1f1b;
+  --page-bg: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+  --shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--page-bg);
+  background-attachment: fixed;
+}
+
+#root {
+  width: 960px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 48px 20px;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 400;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 52px;
+  letter-spacing: -0.5px;
+  margin: 24px 0 16px;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 120%;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  display: inline-flex;
+  font-size: 14px;
+  line-height: 135%;
+  padding: 3px 9px;
+  border-radius: 8px;
+  color: var(--accent);
+  background: var(--code-bg);
+}
+
+@media (max-width: 720px) {
+  :root {
+    font-size: 16px;
+  }
+
+  #root {
+    padding: 24px 14px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
